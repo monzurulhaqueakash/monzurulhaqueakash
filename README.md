@@ -43,9 +43,9 @@ Learn. Build. Break. Fix. Repeat.
 
 | PROJECT | DESCRIPTION |
 |---|---|
-| BD Linux Lab | Linux & IT Learning Platform |
+| Linux | Linux & IT Learning Platform |
 | Linux Terminal | Browser-based Linux Terminal |
-| Python ERP | ERP Application |
+| Cyber Security | Allsafe Cybersecurity Engineer |
 
 ## `04 // GITHUB_STATS`
 
